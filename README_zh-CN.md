@@ -1,3 +1,5 @@
+> **修订版** · [复现入口与图表说明](revision/README_zh-CN.md)。图 5 的原始预测分支为 IMR + 残差。下方保留初投稿的使用说明与历史标签。
+
 <a id="top"></a>
 <div align="center">
 <h1>RePert</h1>

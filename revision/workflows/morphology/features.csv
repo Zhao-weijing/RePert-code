@@ -1,0 +1,243 @@
+feature_index,feature_name,object,channel,channel_scope,measurement_family,biological_module,mapping_status,biological_endpoint,mapping_reason
+0,Cells_AreaShape_Extent,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+1,Cells_AreaShape_FormFactor,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+2,Cells_AreaShape_Orientation,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+3,Cells_AreaShape_Zernike_0_0,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+4,Cells_AreaShape_Zernike_1_1,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+5,Cells_AreaShape_Zernike_2_2,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+6,Cells_AreaShape_Zernike_3_1,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+7,Cells_AreaShape_Zernike_4_2,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+8,Cells_AreaShape_Zernike_4_4,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+9,Cells_AreaShape_Zernike_5_1,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+10,Cells_AreaShape_Zernike_6_0,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+11,Cells_AreaShape_Zernike_6_2,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+12,Cells_AreaShape_Zernike_6_6,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+13,Cells_AreaShape_Zernike_7_1,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+14,Cells_AreaShape_Zernike_7_3,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+15,Cells_AreaShape_Zernike_8_0,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+16,Cells_AreaShape_Zernike_8_2,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+17,Cells_AreaShape_Zernike_8_4,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+18,Cells_AreaShape_Zernike_8_8,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+19,Cells_AreaShape_Zernike_9_1,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+20,Cells_AreaShape_Zernike_9_3,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+21,Cells_AreaShape_Zernike_9_5,Cells,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+22,Cells_Correlation_Correlation_DNA_AGP,Cells,DNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+23,Cells_Correlation_Correlation_ER_AGP,Cells,ER|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+24,Cells_Correlation_Correlation_ER_RNA,Cells,ER|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+25,Cells_Correlation_K_AGP_DNA,Cells,AGP|DNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+26,Cells_Correlation_Overlap_DNA_Mito,Cells,DNA|Mito,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+27,Cells_Correlation_Overlap_Mito_AGP,Cells,Mito|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+28,Cells_Correlation_Overlap_RNA_AGP,Cells,RNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+29,Cells_Correlation_RWC_AGP_RNA,Cells,AGP|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+30,Cells_Correlation_RWC_DNA_AGP,Cells,DNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+31,Cells_Correlation_RWC_DNA_Mito,Cells,DNA|Mito,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+32,Cells_Correlation_RWC_ER_AGP,Cells,ER|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+33,Cells_Correlation_RWC_ER_RNA,Cells,ER|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+34,Cells_Granularity_2_ER,Cells,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+35,Cells_Granularity_2_Mito,Cells,Mito,single_channel,Granularity,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+36,Cells_Granularity_2_RNA,Cells,RNA,single_channel,Granularity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+37,Cells_Granularity_3_AGP,Cells,AGP,single_channel,Granularity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+38,Cells_Granularity_3_ER,Cells,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+39,Cells_Granularity_4_ER,Cells,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+40,Cells_Intensity_IntegratedIntensity_DNA,Cells,DNA,single_channel,Intensity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+41,Cells_Intensity_MADIntensity_ER,Cells,ER,single_channel,Intensity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+42,Cells_Intensity_MassDisplacement_DNA,Cells,DNA,single_channel,Intensity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+43,Cells_Intensity_StdIntensityEdge_Mito,Cells,Mito,single_channel,Intensity,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+44,Cells_Intensity_UpperQuartileIntensity_DNA,Cells,DNA,single_channel,Intensity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+45,Cells_RadialDistribution_MeanFrac_Mito_3of4,Cells,Mito,single_channel,RadialDistribution,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+46,Cells_RadialDistribution_RadialCV_AGP_1of4,Cells,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+47,Cells_RadialDistribution_RadialCV_AGP_2of4,Cells,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+48,Cells_RadialDistribution_RadialCV_AGP_3of4,Cells,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+49,Cells_RadialDistribution_RadialCV_AGP_4of4,Cells,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+50,Cells_RadialDistribution_RadialCV_DNA_1of4,Cells,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+51,Cells_RadialDistribution_RadialCV_DNA_3of4,Cells,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+52,Cells_RadialDistribution_RadialCV_DNA_4of4,Cells,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+53,Cells_RadialDistribution_RadialCV_ER_1of4,Cells,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+54,Cells_RadialDistribution_RadialCV_ER_2of4,Cells,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+55,Cells_RadialDistribution_RadialCV_ER_3of4,Cells,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+56,Cells_RadialDistribution_RadialCV_ER_4of4,Cells,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+57,Cells_RadialDistribution_RadialCV_Mito_4of4,Cells,Mito,single_channel,RadialDistribution,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+58,Cells_RadialDistribution_RadialCV_RNA_1of4,Cells,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+59,Cells_RadialDistribution_RadialCV_RNA_2of4,Cells,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+60,Cells_RadialDistribution_RadialCV_RNA_4of4,Cells,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+61,Cells_Texture_Correlation_ER_5_0,Cells,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+62,Cells_Texture_Correlation_RNA_5_0,Cells,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+63,Cells_Texture_Gabor_AGP_10,Cells,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+64,Cells_Texture_Gabor_AGP_5,Cells,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+65,Cells_Texture_Gabor_ER_5,Cells,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+66,Cells_Texture_InfoMeas1_Mito_20_0,Cells,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+67,Cells_Texture_InfoMeas2_AGP_10_0,Cells,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+68,Cells_Texture_InfoMeas2_AGP_5_0,Cells,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+69,Cells_Texture_InfoMeas2_DNA_20_0,Cells,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+70,Cells_Texture_InfoMeas2_ER_5_0,Cells,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+71,Cells_Texture_SumEntropy_RNA_20_0,Cells,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+72,Cells_Texture_SumVariance_RNA_20_0,Cells,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+73,Cytoplasm_AreaShape_FormFactor,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+74,Cytoplasm_AreaShape_Orientation,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+75,Cytoplasm_AreaShape_Zernike_1_1,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+76,Cytoplasm_AreaShape_Zernike_2_2,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+77,Cytoplasm_AreaShape_Zernike_3_1,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+78,Cytoplasm_AreaShape_Zernike_4_0,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+79,Cytoplasm_AreaShape_Zernike_4_2,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+80,Cytoplasm_AreaShape_Zernike_5_1,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+81,Cytoplasm_AreaShape_Zernike_6_0,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+82,Cytoplasm_AreaShape_Zernike_6_2,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+83,Cytoplasm_AreaShape_Zernike_7_1,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+84,Cytoplasm_AreaShape_Zernike_7_3,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+85,Cytoplasm_AreaShape_Zernike_8_0,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+86,Cytoplasm_AreaShape_Zernike_8_2,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+87,Cytoplasm_AreaShape_Zernike_8_4,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+88,Cytoplasm_AreaShape_Zernike_9_1,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+89,Cytoplasm_AreaShape_Zernike_9_3,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+90,Cytoplasm_AreaShape_Zernike_9_5,Cytoplasm,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+91,Cytoplasm_Correlation_Correlation_ER_AGP,Cytoplasm,ER|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+92,Cytoplasm_Correlation_Correlation_ER_RNA,Cytoplasm,ER|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+93,Cytoplasm_Correlation_Correlation_Mito_ER,Cytoplasm,Mito|ER,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+94,Cytoplasm_Correlation_Correlation_Mito_RNA,Cytoplasm,Mito|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+95,Cytoplasm_Correlation_K_DNA_AGP,Cytoplasm,DNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+96,Cytoplasm_Correlation_Overlap_DNA_AGP,Cytoplasm,DNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+97,Cytoplasm_Correlation_Overlap_DNA_ER,Cytoplasm,DNA|ER,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+98,Cytoplasm_Correlation_Overlap_DNA_Mito,Cytoplasm,DNA|Mito,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+99,Cytoplasm_Correlation_Overlap_DNA_RNA,Cytoplasm,DNA|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+100,Cytoplasm_Correlation_Overlap_ER_AGP,Cytoplasm,ER|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+101,Cytoplasm_Correlation_Overlap_Mito_AGP,Cytoplasm,Mito|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+102,Cytoplasm_Correlation_Overlap_RNA_AGP,Cytoplasm,RNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+103,Cytoplasm_Correlation_RWC_AGP_DNA,Cytoplasm,AGP|DNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+104,Cytoplasm_Correlation_RWC_AGP_RNA,Cytoplasm,AGP|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+105,Cytoplasm_Correlation_RWC_DNA_AGP,Cytoplasm,DNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+106,Cytoplasm_Correlation_RWC_ER_AGP,Cytoplasm,ER|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+107,Cytoplasm_Correlation_RWC_ER_DNA,Cytoplasm,ER|DNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+108,Cytoplasm_Correlation_RWC_ER_RNA,Cytoplasm,ER|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+109,Cytoplasm_Correlation_RWC_Mito_DNA,Cytoplasm,Mito|DNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+110,Cytoplasm_Correlation_RWC_Mito_RNA,Cytoplasm,Mito|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+111,Cytoplasm_Correlation_RWC_RNA_AGP,Cytoplasm,RNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+112,Cytoplasm_Granularity_2_ER,Cytoplasm,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+113,Cytoplasm_Granularity_2_RNA,Cytoplasm,RNA,single_channel,Granularity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+114,Cytoplasm_Granularity_5_AGP,Cytoplasm,AGP,single_channel,Granularity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+115,Cytoplasm_Granularity_5_ER,Cytoplasm,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+116,Cytoplasm_Granularity_5_RNA,Cytoplasm,RNA,single_channel,Granularity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+117,Cytoplasm_Granularity_6_AGP,Cytoplasm,AGP,single_channel,Granularity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+118,Cytoplasm_Granularity_6_ER,Cytoplasm,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+119,Cytoplasm_Intensity_IntegratedIntensityEdge_AGP,Cytoplasm,AGP,single_channel,Intensity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+120,Cytoplasm_Intensity_MADIntensity_DNA,Cytoplasm,DNA,single_channel,Intensity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+121,Cytoplasm_Intensity_MADIntensity_ER,Cytoplasm,ER,single_channel,Intensity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+122,Cytoplasm_Intensity_MassDisplacement_AGP,Cytoplasm,AGP,single_channel,Intensity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+123,Cytoplasm_Intensity_MassDisplacement_DNA,Cytoplasm,DNA,single_channel,Intensity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+124,Cytoplasm_Intensity_MassDisplacement_ER,Cytoplasm,ER,single_channel,Intensity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+125,Cytoplasm_RadialDistribution_MeanFrac_AGP_3of4,Cytoplasm,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+126,Cytoplasm_RadialDistribution_MeanFrac_AGP_4of4,Cytoplasm,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+127,Cytoplasm_RadialDistribution_MeanFrac_DNA_4of4,Cytoplasm,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+128,Cytoplasm_RadialDistribution_MeanFrac_ER_3of4,Cytoplasm,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+129,Cytoplasm_RadialDistribution_MeanFrac_Mito_3of4,Cytoplasm,Mito,single_channel,RadialDistribution,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+130,Cytoplasm_RadialDistribution_MeanFrac_Mito_4of4,Cytoplasm,Mito,single_channel,RadialDistribution,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+131,Cytoplasm_RadialDistribution_MeanFrac_RNA_4of4,Cytoplasm,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+132,Cytoplasm_RadialDistribution_RadialCV_AGP_3of4,Cytoplasm,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+133,Cytoplasm_RadialDistribution_RadialCV_AGP_4of4,Cytoplasm,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+134,Cytoplasm_RadialDistribution_RadialCV_DNA_4of4,Cytoplasm,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+135,Cytoplasm_RadialDistribution_RadialCV_ER_1of4,Cytoplasm,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+136,Cytoplasm_RadialDistribution_RadialCV_ER_4of4,Cytoplasm,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+137,Cytoplasm_Texture_AngularSecondMoment_DNA_20_0,Cytoplasm,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+138,Cytoplasm_Texture_AngularSecondMoment_ER_20_0,Cytoplasm,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+139,Cytoplasm_Texture_Correlation_AGP_5_0,Cytoplasm,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+140,Cytoplasm_Texture_Correlation_DNA_20_0,Cytoplasm,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+141,Cytoplasm_Texture_Correlation_Mito_5_0,Cytoplasm,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+142,Cytoplasm_Texture_InfoMeas1_AGP_20_0,Cytoplasm,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+143,Cytoplasm_Texture_InfoMeas1_DNA_20_0,Cytoplasm,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+144,Cytoplasm_Texture_InfoMeas1_Mito_5_0,Cytoplasm,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+145,Cytoplasm_Texture_InfoMeas2_AGP_10_0,Cytoplasm,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+146,Cytoplasm_Texture_InfoMeas2_AGP_20_0,Cytoplasm,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+147,Cytoplasm_Texture_InfoMeas2_AGP_5_0,Cytoplasm,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+148,Nuclei_AreaShape_FormFactor,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+149,Nuclei_AreaShape_Orientation,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+150,Nuclei_AreaShape_Zernike_0_0,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+151,Nuclei_AreaShape_Zernike_1_1,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+152,Nuclei_AreaShape_Zernike_2_0,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+153,Nuclei_AreaShape_Zernike_3_1,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+154,Nuclei_AreaShape_Zernike_3_3,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+155,Nuclei_AreaShape_Zernike_4_2,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+156,Nuclei_AreaShape_Zernike_4_4,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+157,Nuclei_AreaShape_Zernike_5_5,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+158,Nuclei_AreaShape_Zernike_6_0,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+159,Nuclei_AreaShape_Zernike_6_2,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+160,Nuclei_AreaShape_Zernike_6_4,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+161,Nuclei_AreaShape_Zernike_6_6,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+162,Nuclei_AreaShape_Zernike_7_1,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+163,Nuclei_AreaShape_Zernike_7_3,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+164,Nuclei_AreaShape_Zernike_7_5,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+165,Nuclei_AreaShape_Zernike_7_7,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+166,Nuclei_AreaShape_Zernike_8_0,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+167,Nuclei_AreaShape_Zernike_8_2,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+168,Nuclei_AreaShape_Zernike_8_4,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+169,Nuclei_AreaShape_Zernike_9_1,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+170,Nuclei_AreaShape_Zernike_9_3,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+171,Nuclei_AreaShape_Zernike_9_5,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+172,Nuclei_AreaShape_Zernike_9_7,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+173,Nuclei_Correlation_Correlation_Mito_ER,Nuclei,Mito|ER,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+174,Nuclei_Correlation_K_AGP_RNA,Nuclei,AGP|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+175,Nuclei_Correlation_K_ER_AGP,Nuclei,ER|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+176,Nuclei_Correlation_Overlap_DNA_AGP,Nuclei,DNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+177,Nuclei_Correlation_Overlap_DNA_ER,Nuclei,DNA|ER,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+178,Nuclei_Correlation_Overlap_RNA_AGP,Nuclei,RNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+179,Nuclei_Granularity_2_DNA,Nuclei,DNA,single_channel,Granularity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+180,Nuclei_Granularity_2_ER,Nuclei,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+181,Nuclei_Granularity_2_RNA,Nuclei,RNA,single_channel,Granularity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+182,Nuclei_Granularity_3_ER,Nuclei,ER,single_channel,Granularity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+183,Nuclei_Granularity_3_RNA,Nuclei,RNA,single_channel,Granularity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+184,Nuclei_Granularity_5_DNA,Nuclei,DNA,single_channel,Granularity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+185,Nuclei_Granularity_6_DNA,Nuclei,DNA,single_channel,Granularity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+186,Nuclei_Granularity_7_DNA,Nuclei,DNA,single_channel,Granularity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+187,Nuclei_Granularity_8_DNA,Nuclei,DNA,single_channel,Granularity,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+188,Nuclei_Intensity_MassDisplacement_AGP,Nuclei,AGP,single_channel,Intensity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+189,Nuclei_Intensity_MassDisplacement_ER,Nuclei,ER,single_channel,Intensity,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+190,Nuclei_Intensity_MeanIntensityEdge_AGP,Nuclei,AGP,single_channel,Intensity,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+191,Nuclei_Intensity_StdIntensityEdge_RNA,Nuclei,RNA,single_channel,Intensity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+192,Nuclei_RadialDistribution_RadialCV_AGP_4of4,Nuclei,AGP,single_channel,RadialDistribution,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+193,Nuclei_RadialDistribution_RadialCV_DNA_1of4,Nuclei,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+194,Nuclei_RadialDistribution_RadialCV_DNA_4of4,Nuclei,DNA,single_channel,RadialDistribution,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+195,Nuclei_RadialDistribution_RadialCV_ER_1of4,Nuclei,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+196,Nuclei_RadialDistribution_RadialCV_ER_4of4,Nuclei,ER,single_channel,RadialDistribution,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+197,Nuclei_RadialDistribution_RadialCV_RNA_2of4,Nuclei,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+198,Nuclei_Texture_Correlation_AGP_10_0,Nuclei,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+199,Nuclei_Texture_Correlation_AGP_20_0,Nuclei,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+200,Nuclei_Texture_Correlation_Mito_10_0,Nuclei,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+201,Nuclei_Texture_Correlation_Mito_20_0,Nuclei,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+202,Nuclei_Texture_Correlation_RNA_20_0,Nuclei,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+203,Nuclei_Texture_DifferenceEntropy_DNA_5_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+204,Nuclei_Texture_DifferenceVariance_DNA_5_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+205,Nuclei_Texture_DifferenceVariance_ER_10_0,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+206,Nuclei_Texture_DifferenceVariance_ER_20_0,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+207,Nuclei_Texture_DifferenceVariance_Mito_10_0,Nuclei,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+208,Nuclei_Texture_DifferenceVariance_RNA_20_0,Nuclei,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+209,Nuclei_Texture_Gabor_AGP_10,Nuclei,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+210,Nuclei_Texture_Gabor_AGP_5,Nuclei,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+211,Nuclei_Texture_Gabor_DNA_20,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+212,Nuclei_Texture_Gabor_DNA_5,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+213,Nuclei_Texture_Gabor_ER_20,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+214,Nuclei_Texture_Gabor_ER_5,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+215,Nuclei_Texture_Gabor_Mito_10,Nuclei,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+216,Nuclei_Texture_Gabor_Mito_20,Nuclei,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+217,Nuclei_Texture_InfoMeas1_AGP_20_0,Nuclei,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+218,Nuclei_Texture_InfoMeas1_DNA_20_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+219,Nuclei_Texture_InfoMeas1_ER_20_0,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+220,Nuclei_Texture_InfoMeas1_RNA_20_0,Nuclei,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+221,Nuclei_Texture_InfoMeas2_DNA_20_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+222,Nuclei_Texture_InfoMeas2_ER_10_0,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+223,Nuclei_Texture_InfoMeas2_RNA_20_0,Nuclei,RNA,single_channel,Texture,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+224,Nuclei_Texture_InverseDifferenceMoment_AGP_5_0,Nuclei,AGP,single_channel,Texture,AGP,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+225,Nuclei_Texture_InverseDifferenceMoment_DNA_20_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+226,Nuclei_Texture_InverseDifferenceMoment_Mito_5_0,Nuclei,Mito,single_channel,Texture,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+227,Nuclei_Texture_SumEntropy_DNA_10_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+228,Nuclei_Texture_SumEntropy_DNA_20_0,Nuclei,DNA,single_channel,Texture,DNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+229,Cells_Correlation_Overlap_DNA_RNA,Cells,DNA|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+230,Cells_Correlation_Overlap_Mito_RNA,Cells,Mito|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+231,Cells_Correlation_RWC_Mito_RNA,Cells,Mito|RNA,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+232,Cells_RadialDistribution_FracAtD_RNA_3of4,Cells,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+233,Cells_RadialDistribution_MeanFrac_RNA_3of4,Cells,RNA,single_channel,RadialDistribution,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+234,Cytoplasm_Granularity_5_Mito,Cytoplasm,Mito,single_channel,Granularity,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+235,Cytoplasm_Granularity_6_Mito,Cytoplasm,Mito,single_channel,Granularity,Mito,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+236,Nuclei_Correlation_K_RNA_AGP,Nuclei,RNA|AGP,multi_channel,Correlation,Cross-channel,Mapped,Eligible,Multiple explicit Cell Painting channels or Correlation measurement; Cross-channel has priority.
+237,Nuclei_Intensity_IntegratedIntensity_RNA,Nuclei,RNA,single_channel,Intensity,RNA,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+238,Nuclei_Texture_DifferenceVariance_ER_5_0,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+239,Nuclei_Texture_InverseDifferenceMoment_ER_5_0,Nuclei,ER,single_channel,Texture,ER,Mapped,Eligible,Single explicit Cell Painting channel mapped to its stain module.
+240,Nuclei_AreaShape_Zernike_8_8,Nuclei,,none,AreaShape,Shape,Mapped,Eligible,Channel-independent AreaShape/Neighbors measurement mapped to Shape.
+241,Batch_Number,Unmapped,,none,Others,Unmapped,Unmapped,Excluded,Frozen metadata feature retained in model input; it is not a CellProfiler biological measurement and is excluded from all endpoints.

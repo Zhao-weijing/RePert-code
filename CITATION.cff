@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the RePert Article and the data resources relevant to your analysis."
+title: "Learning reproducible cellular perturbation responses from limited independent measurements"
+type: software
+version: "1.1.0"
+authors:
+  - family-names: Zhao
+    given-names: Weijing
+  - family-names: Li
+    given-names: Bo
+  - family-names: Zhang
+    given-names: Bob
+  - family-names: Wang
+    given-names: Yuqi
+  - family-names: Zhao
+    given-names: Shuping
+  - family-names: Liu
+    given-names: Chengliang
+repository-code: "https://github.com/Zhao-weijing/RePert-code"
+abstract: "RePert code, matched prediction controls, diagnostic analyses, and reproducibility checks for the revised study."

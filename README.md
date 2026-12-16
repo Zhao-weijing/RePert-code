@@ -1,3 +1,5 @@
+> **Revised study** · [Reproduce Figures 2–5, S1–S6 and Tables S7–S16](revision/README.md). In Figure 5 the original predictor used IMR + residual. The following archived instructions and labels refer to the original submission.
+
 <a id="top"></a>
 <div align="center">
 <h1>RePert</h1>
